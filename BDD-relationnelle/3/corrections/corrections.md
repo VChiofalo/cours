@@ -79,7 +79,7 @@ Résultat : 2 lignes, une par note. Si l'élève était inscrit dans deux dépar
 ## Niveau 2 : Lire et corriger les erreurs
 
 1. **Colonne obligatoire oubliée.**
-   Erreur : `#1364 - Field 'city' doesn't have a default value`
+   Warning : `#1364 - Field 'city' doesn't have a default value`
 ```sql
 INSERT INTO student (first_name, last_name, birth_date, city)
 VALUES ('Paul', 'Simon', '2004-06-10', 'Toulouse');
@@ -103,7 +103,7 @@ VALUES (3, 3, '2026-11-10');
    Claire est inscrite en Mathématiques (n°2) et en Informatique (n°1) : n'importe quel autre département convient (ici Biologie, n°3).
 
 4. **Date au mauvais format.**
-   Erreur : `#1292 - Incorrect date value: '10/02/2004' for column 'birth_date' at row 1`
+   Warning : `#1292 - Incorrect date value: '10/02/2004' for column 'birth_date' at row 1`
 ```sql
 INSERT INTO student (first_name, last_name, birth_date, city)
 VALUES ('Léna', 'Morel', '2004-02-10', 'Rennes');
