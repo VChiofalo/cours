@@ -30,7 +30,7 @@ git status
 ```
 
 ```
-On branch main modif
+On branch main
 
 No commits yet
 
