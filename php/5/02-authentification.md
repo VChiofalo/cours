@@ -128,7 +128,7 @@ Points de sécurité :
 
 ### 2.3. Se déconnecter
 
-La déconnexion modifie l'état du site : elle se fait par un petit formulaire en `POST` (III.A), placé dans l'en-tête.
+La déconnexion modifie l'état du site : elle se fait par un petit formulaire en `POST`, placé dans l'en-tête.
 
 ```php
 <form method="post" action="<?= BASE_URL ?>deconnexion.php">
