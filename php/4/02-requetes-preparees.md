@@ -248,3 +248,7 @@ $eleve = $id === false ? null : trouverEleve($pdo, $id);
 La fonction `trouverEleve()` de la partie précèdente cherchait dans un tableau ; celle-ci interroge la base. Pour la page, rien ne change : elle reçoit un élève ou `null`. La partie suivante montrera comment regrouper ces fonctions dans des classes.
 
 **Pratiquons !!** Rdv au fichier `exercices.md`, partie B, niveaux 1 à 3.
+
+---
+
+© Vincent Chiofalo

@@ -229,7 +229,7 @@ Quand un formulaire ne se comporte pas comme prévu, commencez par regarder ce q
 
 Le navigateur montre aussi ce qu'il envoie : outils de développement (`F12`), onglet **Réseau**, puis cliquez sur la requête. Les données d'un formulaire `POST` apparaissent dans l'onglet **Charge utile** (*Payload*) ou **Requête**, selon le navigateur.
 
-**Pratiquons !!** Rdv au fichier `exercices.md`, partie 01, niveaux 1 à 3.
+**Pratiquons !!** Rdv au fichier `exercices.md`, partie A, niveaux 1 à 3.
 
 ---
 

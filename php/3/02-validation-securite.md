@@ -290,7 +290,7 @@ exit;
 
 Les sessions permettront plus tard de transmettre un message sans le faire apparaître dans l'adresse.
 
-**Pratiquons !!** Rdv au fichier `exercices.md`, partie 02, niveaux 1 à 3.
+**Pratiquons !!** Rdv au fichier `exercices.md`, partie B, niveaux 1 à 3.
 
 ---
 

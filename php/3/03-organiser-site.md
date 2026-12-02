@@ -247,7 +247,7 @@ function trouverEleve(array $eleves, int $id): ?array
 }
 ```
 
-**Pratiquons !!** Rdv au fichier `exercices.md`, partie 03, niveaux 1 à 3.
+**Pratiquons !!** Rdv au fichier `exercices.md`, partie C, niveaux 1 à 3.
 
 ---
 

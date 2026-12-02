@@ -1,6 +1,4 @@
-# Partie III : Corrections des exercices
-
-Toutes les corrections ont été testées avec PHP 8.3, avec un serveur local et des requêtes `GET` et `POST`, y compris les données piégées de l'exercice B.6. Aucune ne produit d'avertissement PHP.
+# Corrections
 
 Dans la partie A, les valeurs reçues sont réaffichées **sans** `htmlspecialchars()` : c'est volontaire, `e()` n'est introduite qu'en III.B. La faille est mise en évidence dans l'exercice B.1, et toutes les corrections suivantes l'utilisent.
 

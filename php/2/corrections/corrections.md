@@ -1,7 +1,4 @@
-# Partie II : Corrections des exercices
-
-Toutes les corrections ont été exécutées avec PHP 8.3. Les résultats qui dépendent de la date (âges, date du jour) correspondent au 17/11/2026.
-
+# Corrections
 ---
 
 ## Partie A : Variables, types, opérateurs et chaînes

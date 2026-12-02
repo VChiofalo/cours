@@ -79,7 +79,7 @@ L'email est construit à partir du prénom et du nom, en minuscules.
 
 Créez le fichier `age.php`. À partir de `$dateNaissance = '2003-09-07';` :
 
-1. extrayez l'année de naissance avec `substr()`, et convertissez-la en entier ;
+1. extrayez l'année de naissance avec `substr()`, et convertissez-la en un entier ;
 2. calculez l'âge approximatif de l'élève : année en cours moins année de naissance ;
 3. affichez `Noah aura 23 ans dans l'année.`, avec l'âge calculé ;
 4. extrayez de la même façon le mois et le jour, et affichez la date au format `07/09/2003`.
